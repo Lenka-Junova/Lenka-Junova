@@ -1,11 +1,11 @@
 👋 Hi, I’m @Lenka-Junova
 
-👀 I’m a Junior Test Automation Engineer with interest in learning how to code 💞 💪
+👀 I’m a Test Automation Engineer with interest in learning how to code 💞 💪
 
-🌱 I’m currently learning unit tests, work with frameworks (Cypress, Robot Framework, Playwright). 📖 
-💻 I have some experience with HTML, CSS, SQL, JavaScript, Python, Bash, Postman, SOAP UI, Robot Framework (Python).
+🌱 I’m currently learning unit tests and work with test frameworks. 📖 
+💻 I have some experience with HTML, CSS, SQL, JavaScript, Python, Bash, Postman, SOAP UI, Robot Framework.
 
-I am working on HIL test automation in ENNA Framework (Python) under Digiteq Automotive.
+I worked in HIL testing, besides manual testing I also spend time in test automation (functional tests for HW/SW integration for particular car functions and components, i.e. sunroof, central locking, interior lighting). We worked in ENNA Framework (Python, Pycharm, GitLab repos) under Digiteq Automotive (work done for ŠKODA auto a.s. - Volkswagen Group). Sadly, files connected to this project cannot be here.
 
 📫 How to reach me -> LinkedIn 🦖 
 
